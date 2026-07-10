@@ -6,6 +6,7 @@ import HeroBillboardBrand from '@/components/sections/hero/HeroBillboardBrand';
 import MetricsFeatureCards from '@/components/sections/metrics/MetricsFeatureCards';
 import TestimonialMarqueeOverlayCards from '@/components/sections/testimonial/TestimonialMarqueeOverlayCards';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
+import { ArrowRight, Sparkles } from 'lucide-react';
 
 export default function HomePage() {
   return (
