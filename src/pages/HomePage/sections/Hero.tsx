@@ -14,8 +14,7 @@ export default function HeroSection(): React.JSX.Element {
                 description="Build the Backyard You've Always Imagined. Custom-designed luxury pools, outdoor living spaces, and breathtaking backyard environments built with precision, craftsmanship, and timeless design."
                 primaryButton={{ text: "Schedule a Free Consultation", href: "#contact" }}
                 secondaryButton={{ text: "View Our Projects", href: "#projects" }}
-                videoSrc="http://img.b2bpic.net/free-photo/no-people-just-nature-beauty-reflected-water-generated-by-ai_188544-9838.jpg"
-                imageSrc="http://img.b2bpic.net/free-photo/woman-sitting-by-poolside-wiht-mountain-view_53876-14438.jpg"
+                imageSrc="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=2000&auto=format&fit=crop"
                 textAnimation="fade-blur"
               />
             </SectionErrorBoundary>
