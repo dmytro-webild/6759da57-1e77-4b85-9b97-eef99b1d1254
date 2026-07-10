@@ -8,7 +8,6 @@ import React from 'react';
 import HeroSection from './HomePage/sections/Hero';
 import MetricsSection from './HomePage/sections/Metrics';
 import DesignSection from './HomePage/sections/Design';
-import ConstructionSection from './HomePage/sections/Construction';
 import LivingSection from './HomePage/sections/Living';
 import ProjectsSection from './HomePage/sections/Projects';
 import TestimonialsSection from './HomePage/sections/Testimonials';
@@ -16,7 +15,8 @@ import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
 import FooterSection from './HomePage/sections/Footer';
 
-export default function HomePage(): React.JSX.Element {
+
+import ConstructionProcessSection from './HomePage/sections/ConstructionProcess';export default function HomePage(): React.JSX.Element {
   return (
 <>
       <HeroSection />
@@ -24,8 +24,8 @@ export default function HomePage(): React.JSX.Element {
       <MetricsSection />
 
       <DesignSection />
+      <ConstructionProcessSection />
 
-      <ConstructionSection />
 
       <LivingSection />
 
