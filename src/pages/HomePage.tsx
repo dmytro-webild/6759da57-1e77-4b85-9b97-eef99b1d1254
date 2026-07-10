@@ -16,10 +16,12 @@ import ContactSection from './HomePage/sections/Contact';
 import FooterSection from './HomePage/sections/Footer';
 
 
-import ConstructionProcessSection from './HomePage/sections/ConstructionProcess';export default function HomePage(): React.JSX.Element {
+import ConstructionProcessSection from './HomePage/sections/ConstructionProcess';
+import VideoBreakSection from './HomePage/sections/VideoBreak';export default function HomePage(): React.JSX.Element {
   return (
 <>
       <HeroSection />
+      <VideoBreakSection />
 
       <MetricsSection />
 
