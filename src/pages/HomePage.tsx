@@ -5,7 +5,8 @@ import FeaturesMediaCarousel from '@/components/sections/features/FeaturesMediaC
 import HeroBillboardBrand from '@/components/sections/hero/HeroBillboardBrand';
 import MetricsFeatureCards from '@/components/sections/metrics/MetricsFeatureCards';
 import TestimonialMarqueeOverlayCards from '@/components/sections/testimonial/TestimonialMarqueeOverlayCards';
-import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
+import FooterBasic from '@/components/sections/footer/FooterBasic';
+import SectionErrorBoundary from '@/components/ui/SectionErrorBoundary';
 import { ArrowRight, Sparkles } from 'lucide-react';
 
 export default function HomePage() {
@@ -165,6 +166,20 @@ export default function HomePage() {
             primaryButton={{ text: "Schedule Free Consultation", href: "#" }}
             secondaryButton={{ text: "View Portfolio", href: "#projects" }}
             textAnimation="fade"
+          />
+        </SectionErrorBoundary>
+      </div>
+
+      <div id="footer" data-section="footer" data-webild-component="FooterBasic" data-webild-component-path="@/components/sections/footer/FooterBasic">
+        <SectionErrorBoundary name="footer">
+          <FooterBasic
+            columns={[
+              { title: "Company", items: [{ label: "About", href: "#" }, { label: "Projects", href: "#" }, { label: "Contact", href: "#" }] },
+              { title: "Services", items: [{ label: "Design", href: "#" }, { label: "Construction", href: "#" }, { label: "Outdoor", href: "#" }] },
+              { title: "Legal", items: [{ label: "Privacy", href: "#" }, { label: "Terms", href: "#" }] }
+            ]}
+            leftText="© 2024 LUXURY POOLS. All rights reserved."
+            rightText="Crafted with precision."
           />
         </SectionErrorBoundary>
       </div>
