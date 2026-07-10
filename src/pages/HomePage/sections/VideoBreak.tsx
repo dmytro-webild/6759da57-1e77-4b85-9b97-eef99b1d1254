@@ -5,7 +5,7 @@ export default function VideoBreakSection() {
     <section data-webild-section="video-break" id="video-break" className="relative w-full h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <video
-          src="https://cdn.coverr.co/videos/coverr-flowing-water-in-a-river-5244/1080p.mp4"
+          src="https://assets.mixkit.co/videos/preview/mixkit-water-ripples-on-a-pool-surface-20728-large.mp4"
           autoPlay
           loop
           muted
