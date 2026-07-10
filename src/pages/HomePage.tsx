@@ -50,12 +50,12 @@ export default function HomePage() {
             title="Custom Pool Design"
             description="Each project begins with a 3D visualization tailored to the natural architecture of your estate."
             items={[
-              { title: "Infinity Pools", description: "Seamless water horizons.", buttonIcon: "ArrowRight", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-outdoor-swimming-pool-with-stair_74190-6838.jpg" },
-              { title: "Geometric Pools", description: "Structured elegance and symmetry.", buttonIcon: "ArrowRight", imageSrc: "http://img.b2bpic.net/free-photo/umbrella-chair-with-pool_74190-4135.jpg" },
-              { title: "Luxury Spas", description: "Integrated wellness sanctuaries.", buttonIcon: "ArrowRight", imageSrc: "http://img.b2bpic.net/free-photo/friends-having-nice-barbeque-together_23-2149271918.jpg" },
-              { title: "Lap Pools", description: "Fitness meets sophistication.", buttonIcon: "ArrowRight", imageSrc: "http://img.b2bpic.net/free-photo/stair-pool_1203-2592.jpg" },
-              { title: "Freeform Pools", description: "Organic shapes crafted for nature.", buttonIcon: "ArrowRight", imageSrc: "http://img.b2bpic.net/free-photo/luxurious-modern-villa-with-swimming-pool_23-2152008224.jpg" },
-              { title: "Permit Planning", description: "Full regulatory management.", buttonIcon: "ArrowRight", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-santorini-garden_23-2151977280.jpg" }
+              { title: "Infinity Pools", description: "Seamless water horizons.", buttonIcon: ArrowRight, imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-outdoor-swimming-pool-with-stair_74190-6838.jpg" },
+              { title: "Geometric Pools", description: "Structured elegance and symmetry.", buttonIcon: ArrowRight, imageSrc: "http://img.b2bpic.net/free-photo/umbrella-chair-with-pool_74190-4135.jpg" },
+              { title: "Luxury Spas", description: "Integrated wellness sanctuaries.", buttonIcon: ArrowRight, imageSrc: "http://img.b2bpic.net/free-photo/friends-having-nice-barbeque-together_23-2149271918.jpg" },
+              { title: "Lap Pools", description: "Fitness meets sophistication.", buttonIcon: ArrowRight, imageSrc: "http://img.b2bpic.net/free-photo/stair-pool_1203-2592.jpg" },
+              { title: "Freeform Pools", description: "Organic shapes crafted for nature.", buttonIcon: ArrowRight, imageSrc: "http://img.b2bpic.net/free-photo/luxurious-modern-villa-with-swimming-pool_23-2152008224.jpg" },
+              { title: "Permit Planning", description: "Full regulatory management.", buttonIcon: ArrowRight, imageSrc: "http://img.b2bpic.net/free-photo/beautiful-santorini-garden_23-2151977280.jpg" }
             ]}
             textAnimation="fade"
           />
@@ -89,12 +89,12 @@ export default function HomePage() {
             title="Outdoor Living"
             description="Extend your home's luxury into the backyard with bespoke entertainment spaces."
             items={[
-              { title: "Kitchens", description: "Fully equipped outdoor chef stations.", buttonIcon: "Sparkles", imageSrc: "http://img.b2bpic.net/free-photo/cute-woman-sunglasses-sunbathing-looking-relaxed_259150-59183.jpg" },
-              { title: "Fire Features", description: "Bespoke fire pits and bowls.", buttonIcon: "Sparkles", imageSrc: "http://img.b2bpic.net/free-photo/lamp-against-red-brick-wall-night_1339-3096.jpg" },
-              { title: "Pergolas", description: "Architectural shade structures.", buttonIcon: "Sparkles", imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263533.jpg" },
-              { title: "Bars", description: "Premium outdoor lounge bars.", buttonIcon: "Sparkles", imageSrc: "http://img.b2bpic.net/free-photo/modern-chair-table_74190-1649.jpg" },
-              { title: "Lighting", description: "Intelligent nightscapes.", buttonIcon: "Sparkles", imageSrc: "http://img.b2bpic.net/free-photo/table-dinner_74190-1261.jpg" },
-              { title: "Stone Decking", description: "Natural luxury surfaces.", buttonIcon: "Sparkles", imageSrc: "http://img.b2bpic.net/free-photo/rustic-patio-with-deck-furniture-vegetation_23-2150698328.jpg" }
+              { title: "Kitchens", description: "Fully equipped outdoor chef stations.", buttonIcon: Sparkles, imageSrc: "http://img.b2bpic.net/free-photo/cute-woman-sunglasses-sunbathing-looking-relaxed_259150-59183.jpg" },
+              { title: "Fire Features", description: "Bespoke fire pits and bowls.", buttonIcon: Sparkles, imageSrc: "http://img.b2bpic.net/free-photo/lamp-against-red-brick-wall-night_1339-3096.jpg" },
+              { title: "Pergolas", description: "Architectural shade structures.", buttonIcon: Sparkles, imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263533.jpg" },
+              { title: "Bars", description: "Premium outdoor lounge bars.", buttonIcon: Sparkles, imageSrc: "http://img.b2bpic.net/free-photo/modern-chair-table_74190-1649.jpg" },
+              { title: "Lighting", description: "Intelligent nightscapes.", buttonIcon: Sparkles, imageSrc: "http://img.b2bpic.net/free-photo/table-dinner_74190-1261.jpg" },
+              { title: "Stone Decking", description: "Natural luxury surfaces.", buttonIcon: Sparkles, imageSrc: "http://img.b2bpic.net/free-photo/rustic-patio-with-deck-furniture-vegetation_23-2150698328.jpg" }
             ]}
             textAnimation="fade-blur"
           />
